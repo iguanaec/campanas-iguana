@@ -22,6 +22,10 @@ Fase: entrevista · Actualizado: 2026-12-14 · Tipo: nueva
 - Punto de partida: 41 seguidores al 14/dic/2026, fuente: insights de Instagram que Iguana ya registra cada lunes (PUNTO_DE_PARTIDA, FUENTE_METRICAS).
 - El servicio de impuestos y facturas por WhatsApp aún no existe: no anunciarlo ni insinuarlo en nada que escriba el agente (NO_HACER). Tampoco anunciar nada que el asistente no haga todavía.
 - Conector: Composio, ya conectado a la cuenta de Claude de la persona. Sin .mcp.json y sin llaves en el proyecto. Aún no pautan; lo usarán cuando empiecen. Lo que escriba o publique siempre espera su «sí»; nada de YouTube por Composio (CONECTORES).
+- Puesto: revisor de contenido para ganar seguidores. Entrada: borrador de un reel o post (PUESTO, ENTRADA_PUESTO).
+- Salida: tres cambios, cada uno con el video y el minuto del maestro que lo enseña; además, tendencias de lo que de verdad está funcionando, separando lo que el maestro muestra en pantalla o con ejemplo de lo que solo dice (SALIDA_PUESTO). NOMBRE_BUILD: revisor-de-contenido-para-seguidores. ROL_AGENTE: revisa.
+- Maestros pedidos: dos videos de links dados (uno de Alex Hormozi, uno de Emprende Aprendiendo) y «etc.»; faltan más links (MAESTROS).
+- Llave de Gemini: la persona la pegó en el chat; quedó expuesta, se le pidió cambiarla y no se usa ni se guarda. VIA_LECTURA queda en pegada por ahora.
 ## Supuse esto
 - VIA_LECTURA: pegada, porque no hay llave de Gemini todavía.
 - LLAVE_YOUTUBE: no.
@@ -30,7 +34,8 @@ Fase: entrevista · Actualizado: 2026-12-14 · Tipo: nueva
 - NOMBRE: Equipo Iguana, porque no dio un nombre propio.
 - VOZ_EJEMPLOS: los textos de las piezas del PDF (captions y guiones), supuesto.
 ## Falta
-- [FALTA: puesto, entrada y salida, maestros y vía de lectura (mensaje 4)]
+- [FALTA: si los dos videos enseñan el método o solo muestran un resultado, su fecha y sus vistas (regla: máximo 12 meses y mínimo 10 000 vistas), y más links]
+- [FALTA: uso y destino (mensaje 5)]
 ## Conectores
 - Composio (ya conectado en la cuenta de Claude): para leer métricas de redes cuando pauten. No escribe ni publica sin «sí». No se usa con YouTube. Sin variables en el proyecto.
 ## Revisión
