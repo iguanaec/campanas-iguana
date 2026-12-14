@@ -18,6 +18,10 @@ Fase: entrevista · Actualizado: 2026-12-14 · Tipo: nueva
 - Equipo: Nico (cara de marca), Gus (CEO, credibilidad), Esteban (producto, voz en off).
 - Pendiente de su lado: aún no hay clientes, así que no se citan casos.
 - Llaves: GEMINI_API_KEY no existe, YOUTUBE_API_KEY no existe (revisado con la guardia).
+- Métrica principal: más seguidores en Instagram y redes, revisada cada lunes (METRICA_PRINCIPAL, FRECUENCIA).
+- Punto de partida: 41 seguidores al 14/dic/2026, fuente: insights de Instagram que Iguana ya registra cada lunes (PUNTO_DE_PARTIDA, FUENTE_METRICAS).
+- El servicio de impuestos y facturas por WhatsApp aún no existe: no anunciarlo ni insinuarlo en nada que escriba el agente (NO_HACER). Tampoco anunciar nada que el asistente no haga todavía.
+- Conector: Composio, ya conectado a la cuenta de Claude de la persona. Sin .mcp.json y sin llaves en el proyecto. Aún no pautan; lo usarán cuando empiecen. Lo que escriba o publique siempre espera su «sí»; nada de YouTube por Composio (CONECTORES).
 ## Supuse esto
 - VIA_LECTURA: pegada, porque no hay llave de Gemini todavía.
 - LLAVE_YOUTUBE: no.
@@ -26,8 +30,8 @@ Fase: entrevista · Actualizado: 2026-12-14 · Tipo: nueva
 - NOMBRE: Equipo Iguana, porque no dio un nombre propio.
 - VOZ_EJEMPLOS: los textos de las piezas del PDF (captions y guiones), supuesto.
 ## Falta
-- [FALTA: métrica principal confirmada, si el servicio de impuestos y facturas ya funciona (mensaje 3)]
+- [FALTA: puesto, entrada y salida, maestros y vía de lectura (mensaje 4)]
 ## Conectores
-- ninguno por ahora
+- Composio (ya conectado en la cuenta de Claude): para leer métricas de redes cuando pauten. No escribe ni publica sin «sí». No se usa con YouTube. Sin variables en el proyecto.
 ## Revisión
 - pendiente
